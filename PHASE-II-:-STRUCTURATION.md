@@ -7,6 +7,7 @@
 ​Fonction Logique : Création de la première boucle de rétroaction (B/C). C'est l'étape où le programme vérifie ses propres données pour s'auto-entretenir. Le Bloc D-G transforme ensuite ce plan en un volume physique (3D).
 
 ​🔎 Preuves de Validation Scientifique (Audit 2026)
+
 ​1. Biologie Native : La Preuve H4 (Attracteurs de Complexité)
 ​Le Phénomène : Dans les systèmes complexes (repliement des protéines, réseaux neuronaux), les données convergent systématiquement vers 4 attracteurs dominants.
 ​Validation MSO : C'est la signature de la Base 4. Le vivant choisit le "4" car c'est le ratio d'or de l'efficacité énergétique. Du DNA (4 bases) à la cognition, la structure B/C optimise le calcul biologique.
