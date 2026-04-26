@@ -22,8 +22,7 @@
 
 ​1. Efficience Énergétique : Économie de 20 MW
 ​Le Phénomène : Réduction drastique de la consommation lors du passage B2 ➔ B4.
-​Validation MSO : La suppression de la friction informationnelle permet d'opérer à des niveaux de cohérence impossibles en base binaire.
-​DOI : [10.1038/s42004-024-01168-w](https://doi.org/10.1038/s42004-024-01168-w)
+​Validation MSO : La suppression de la friction informationnelle permet d'opérer à des niveaux de cohérence impossibles en base binaire. réf Blog.
 
 ​2. Limites de Complexité : Nsat84
 ​Le Phénomène : Transition de phase topologique et saturation des réseaux.
