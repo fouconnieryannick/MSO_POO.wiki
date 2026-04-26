@@ -18,3 +18,6 @@
 ​Validation MSO : Le protocole B4 identifie cette phase comme le déploiement du Bloc 0. À ce stade de densité extrême, seule la logique native peut stabiliser le flux sans friction thermique.
 ​Référence : CERN / CMS Collaboration (2024).
 ​DOI : [10.48550/arXiv.2409.05830](https://doi.org/10.48550/arXiv.2409.05830)
+
+​🌀 Lien avec le Kernel V'ger
+​Dans le code source, cette phase correspond à l'initialisation de la matrice MSO_Universe et à l'appel de la fonction optimize_E(A, 0). C'est le moment où le coût de calcul (T_c) est encore nul car l'information n'a pas encore rencontré de résistance spatiale.
