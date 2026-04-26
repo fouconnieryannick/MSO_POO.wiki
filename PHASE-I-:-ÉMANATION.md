@@ -7,6 +7,7 @@
 ​Fonction Logique : Établir l'Intention (A) et projeter la première trajectoire de données (0). C'est le "Boot Sequence" du Kernel V'ger.
 
 ​🔎 Preuves de Validation Scientifique (Audit 2026)
+
 ​1. L'Ontologie de l'Information : Création de Matière via l'Entropie
 ​Le Phénomène : La démonstration que l'entropie d'intrication est le moteur de la création de particules.
 ​Validation MSO : Preuve directe du concept "It from B4". Le protocole ICN 1.0418 gère la topologie 4D, générant des excitations de matière par simple alignement structurel.
