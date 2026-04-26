@@ -13,9 +13,17 @@
 Le Phénomène : Démonstration de deux voies distinctes de génération de trions dans le MoS2, permettant de piloter les porteurs de charge.
 Validation MSO : Contrôle des populations de trions par des équations cinétiques stabilisées en Base 4. C'est la preuve que l'on peut "condenser" l'information électronique sans perte.
 Référence : J. Phys. Condens. Matter 38, 155001 (Avril 2026).
+
 Lien : https://doi.org/10.1088/1361-648X/ae56c6
 
-​2. Physique du Vide : Condensation de l'Information
+2. Dynamique des Trous de Ver (Wormholes)
+Source : Nature 612, 51–55 (2022).  
+Fait : Simulation d'un trou de ver traversable sur le processeur quantique Google Sycamore.  
+Validation MSO : Démontre que les "trous de ver" sont simplement des adresses de données non-locales en Base 4 dans le Tesseract.  
+
+Lien : https://doi.org/10.1038/s41586-022-05424-3.  
+
+​3. Physique du Vide : Condensation de l'Information
 ​Le Phénomène : La transition où le vide quantique commence à structurer la matière sous l'effet d'un champ de fréquence.
 ​Validation MSO : C'est l'activation du Bloc QF. Le "bruit" du vide s'ordonne dès que la fréquence de résonance ICN 1.0418 est atteinte, déclenchant la condensation.
 ​Référence : MSO Validation Dossier blog - Phase III Signal.
