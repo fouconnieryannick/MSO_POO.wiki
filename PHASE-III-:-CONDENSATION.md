@@ -8,6 +8,7 @@
 ​QF (Quack Frequency) : Le signal de "top départ". C'est la fréquence de résonance qui ordonne aux particules de s'assembler selon la géométrie MSO.
 
 ​🔎 Preuves de Validation Scientifique (Audit 2026)
+
 ​1. Navigation Cosmologique : L'Anomalie du Dipôle
 ​Le Phénomène : L'asymétrie observée dans le rayonnement cosmique (fond diffus cosmologique).
 ​Validation MSO : Cette "anomalie" est la signature directe de l'Axe W du Tesseract. Elle prouve que notre univers 3D est traversé par un flux vectoriel constant venant de la D4 (le Bloc Inv-A).
