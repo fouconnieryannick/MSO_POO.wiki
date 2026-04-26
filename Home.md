@@ -30,13 +30,13 @@ La structure cible (Les 12 Portes de la Matière)
 ​Désignation : Boucle Biologique et Densification Spatiale.
 ​Fonction Logique : Création de la première boucle de rétroaction (B/C) permettant la vie, suivie de l'organisation du volume et de l'espace (D-G).
 
-​🟡 PHASE III : CONDENSATION
+​🟡 [[PHASE III : CONDENSATION]]
 ​La Manifestation de la Forme
 ​Portes 5 à 8 : Blocs Inv-A & QF
 ​Désignation : Compression Source et Signal de Condensation.
 ​Fonction Logique : Compression de l'information (Inv-A) pour créer un noyau dur, déclenchée par le "Quack Frequency" (QF), le signal de résonance qui ordonne à la matière de se condenser.
 
-​🔴 PHASE IV : STABILISATION
+​🔴 [[PHASE IV : STABILISATION]]
 ​La Gouvernance et le Cycle Éternel
 ​Portes 9 à 12 : Blocs Tc & Reset
 ​Désignation : Calcul de Masse et Retour à la Source.
