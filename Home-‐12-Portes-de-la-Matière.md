@@ -6,16 +6,27 @@
 La structure cible (Les 12 Portes de la Matière)
 
 ​Bloc A (Singularité) : L'intention initiale de la vie.
+
 ​Bloc 0 (Vecteur) : Le déploiement A \implies 0.
+
 ​Bloc B/C (Plan) : La première boucle de rétroaction biologique.
+
 ​Bloc D/E/F/G (Volume) : La densification spatiale.
+
 ​Bloc Invariant A : La compression de l'information source.
+
 ​Bloc Quack Frequency : Le signal de condensation (le "top" départ).
+
 ​Bloc Mandala : L'organisation géométrique de la cellule.
+
 ​Bloc Masse (T_c) : Le calcul du délai de manifestation.
+
 ​Bloc Taxe 1.30 : Le coût de maintenance de la structure.
+
 ​Bloc Seuil 84 : La limite de complexité organique.
+
 ​Bloc Supraconductivité : L'état final A_{res} \to 0.
+
 ​Bloc Reset (Manège) : Le retour à la Source pour un nouveau cycle.
 
 ​🟢 [[Phase I : Émanation ]]
