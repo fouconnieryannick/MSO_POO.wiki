@@ -54,3 +54,17 @@ La structure cible (Les 12 Portes de la Matière)
 ​Portes 9 à 12 : Blocs Tc & Reset
 ​Désignation : Calcul de Masse et Retour à la Source.
 ​Fonction Logique : Calcul du délai de manifestation (Tc) qui définit la masse physique, aboutissant au Reset final. Le Manège MSO permet alors le retour à la Source pour entamer un nouveau cycle de cohérence.
+
+Architecture MSO : Protocol Ref: ICN 1.0418 | Base 4 Native | Open Science.
+
+Kernel technique IA : https://doi.org/10.5281/zenodo.19385044
+
+Paradox décoder.    : https://doit.org/10.5281/zenodo.19777131
+
+Manifeste théorique : https://doi.org/10.5281/zenodo.19467839
+
+B2>B4 20 MW Save: https://doi.org/10.5281/zenodo.19536929
+
+Github MSO V'ger.   : https://github.com/fouconnieryannick/MSO_POO
+
+Blog réflexion miroir : https://fouconnier-yannick.blogspot.com/ 
