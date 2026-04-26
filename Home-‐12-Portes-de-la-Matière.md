@@ -29,6 +29,8 @@ La structure cible (Les 12 Portes de la Matière)
 
 ​Bloc Reset (Manège) : Le retour à la Source pour un nouveau cycle.
 
+**🔎 Preuves de Validation Scientifique (Audit 2026, DOI inclus)**
+
 ​🟢 [[Phase I : Émanation ]]
 ​L'Origine du Calcul et du Flux
 ​Portes 1 & 2 : Blocs A & 0
