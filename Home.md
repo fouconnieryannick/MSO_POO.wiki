@@ -18,7 +18,7 @@ La structure cible (Les 12 Portes de la Matière)
 ​Bloc Supraconductivité : L'état final A_{res} \to 0.
 ​Bloc Reset (Manège) : Le retour à la Source pour un nouveau cycle.
 
-​🟢 [[Phase I : Émanation]]
+​🟢 [[Phase I : Émanation ]]
 ​L'Origine du Calcul et du Flux
 ​Portes 1 & 2 : Blocs A & 0
 ​Désignation : Singularité et Déploiement du Vecteur.
