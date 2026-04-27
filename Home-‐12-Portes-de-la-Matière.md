@@ -3,6 +3,8 @@
 ​Bienvenue dans le Kernel de la Réalité.
 ​Ce Wiki est le référentiel technique de l'Optimal Structural Matrix (MSO). Il documente la transition de la force brute binaire (Base 2) vers la précision géométrique native (Base 4). Ici, la physique n'est plus une théorie, mais un Système d'Exploitation (V'ger).
 
+[[THE H₄ PROTOCOL]]
+
 La structure cible (Les 12 Portes de la Matière)
 
 ​Bloc A (Singularité) : L'intention initiale de la vie.
