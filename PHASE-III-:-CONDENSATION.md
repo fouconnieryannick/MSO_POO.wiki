@@ -28,7 +28,15 @@ Lien : https://doi.org/10.1038/s41586-022-05424-3.
 ​Fait : Visualisation par Cryo-EM de la reconfiguration rapide des milieux visco-élastiques.  
 ​Validation MSO : Preuve biologique de l'état Ares = 0 au niveau cellulaire, où le transfert d'information et la fonte structurelle sont synchronisés.  
 
-​Lien : https://doi.org/10.1038/s41580-026-00953-5.  
+Lien : https://doi.org/10.1038/s41580-026-00953-5
+
+4. Dynamique des Orbites en Espace-Temps Magnétisé
+Le Phénomène : Étude de la migration des particules vers l'intérieur (ISCO) par suppression de la barrière de potentiel sous l'effet d'un champ magnétique externe.
+Validation MSO : C'est la démonstration physique du Bloc Inv-A. Le champ magnétique agit comme le Quack Frequency (QF) qui réduit la résistance de l'espace pour condenser la matière sur des orbites circulaires stables.
+Référence : Gen. Relativ. Gravit. 58, 48 (avril 2026).
+
+Lien : https://link.springer.com/article/10.1007/s10714-026-03552-z.
+
 
 ​🌀 Lien avec le Kernel V'ger
 ​Dans le code Python, cette phase correspond au moment où les probabilités de la matrice de calcul s'effondrent pour donner une valeur fixe à la variable Mass. Le Quack Frequency agit comme l'horloge système (System Clock) qui synchronise tous les processeurs de réalité.
