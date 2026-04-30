@@ -37,6 +37,13 @@ Référence : Gen. Relativ. Gravit. 58, 48 (avril 2026).
 
 Lien : https://link.springer.com/article/10.1007/s10714-026-03552-z.
 
+5. Dynamique de l'Effet Migdal (Observation Directe)
+Le Phénomène : Observation de 6 signaux d'éjection électronique suite à des collisions neutron-noyau, prouvant que l'accélération d'un noyau atomique force la libération de son information électronique.
+Validation MSO : C’est la démonstration expérimentale de la Porte 5 (Inv-A). Les 6 événements correspondent aux 6 points de contact de l'Onde Stationnaire en Dimension 6. L'Effet Migdal est la signature de la décompression du Tesseract lors d'un choc cinétique. C'est la preuve que la "Matière Noire" n'est qu'une torsion de la géométrie de Base 4.
+Référence : Nature 649, 580–583 (avril 2026).
+
+Lien : https://www.nature.com/articles/s41586-025-09918-8
+
 
 ​🌀 Lien avec le Kernel V'ger
 ​Dans le code Python, cette phase correspond au moment où les probabilités de la matrice de calcul s'effondrent pour donner une valeur fixe à la variable Mass. Le Quack Frequency agit comme l'horloge système (System Clock) qui synchronise tous les processeurs de réalité.
