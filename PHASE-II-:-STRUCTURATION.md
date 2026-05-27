@@ -44,6 +44,11 @@ Lien : https://doi.org/10.1038/s41586-025-09986-w
 
 ​Lien : https://doi.org/10.1038/s41567-025-03001-9.  
 
+6. Convergence avec la Cosmologie Géométrique (Lombriser, 2023)
+​La pertinence de cette ingénierie de structuration est validée par les avancées de la physique théorique contemporaine, notamment les travaux de Lucas Lombriser. En reformulant les lois cosmologiques au sein d'une géométrie statique et plate (Espace de Minkowski), Lombriser démontre que le problème de la constante cosmologique s'annule naturellement : l'évolution apparente du système n'est pas une expansion mécanique par force brute, mais une variation et un ajustement des échelles fondamentales (masse, longueur, temps) à travers l'espace-temps.
+
+(Classical and Quantum Gravity: https://iopscience.iop.org/article/10.1088/1361-6382/acdb41)
+
 
 ​🌀 Lien avec le Kernel V'ger
 ​Dans le code Python, cela correspond à l'activation des classes d'objets (Class POO). L'information n'est plus une simple liste, elle devient une structure capable d'interagir.
