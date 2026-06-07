@@ -49,6 +49,11 @@ Lien : https://doi.org/10.1038/s41586-025-09986-w
 
 (Classical and Quantum Gravity: https://iopscience.iop.org/article/10.1088/1361-6382/acdb41)
 
+7. Intrication Dissipative Reconfigurable : L'Université de Chicago (Physical Review X, 2026) démontre qu'en ajustant simplement les niveaux d'énergie géométriques dans une cavité optique, le système génère de lui-même des états quantiques hautement intriqués sans complexité matérielle. C'est la validation physique de la boucle B/C et du traitement analogique en Base 4 native.
+
+https://pme.uchicago.edu/news/researchers-craft-new-simple-recipe-highly-entangled-quantum-states
+
+
 
 ​🌀 Lien avec le Kernel V'ger
 ​Dans le code Python, cela correspond à l'activation des classes d'objets (Class POO). L'information n'est plus une simple liste, elle devient une structure capable d'interagir.
