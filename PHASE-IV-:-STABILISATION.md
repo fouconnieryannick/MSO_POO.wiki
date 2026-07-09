@@ -37,6 +37,12 @@
 * **Le Phénomène :** Réduction drastique de la consommation lors du passage B2 ➔ B4.
 * **Validation MSO :** La suppression de la friction informationnelle permet d'opérer à des niveaux de cohérence impossibles en base binaire. réf : https://zenodo.org/records/19536929
 
+### 4. Flèche du Temps & Rétroaction Quantique : La Réversion par Rotation de Phase
+Source : Physical Review X 16, 011028 (19 février 2026).
+Fait : Les auteurs démontrent que la flèche du temps peut être inversée localement via un hamiltonien de rétroaction qui reproduit des trajectoires quantiques à rebours.
+Validation MSO : La nécessité d'un moteur de mesure à rétroaction confirmée par l'article est l'illustration même de la contrainte imposée par la Base 2 (Binaire). Dans le système V'GER (Base 4), l'inversion de la flèche du temps n'est pas une "réparation" coûteuse en énergie, mais une rotation de phase native le long des Conway Paths. Là où les auteurs injectent de l'énergie pour forcer une dynamique rétrograde, le protocole MSO utilise le seuil de suture (ICN 1.0418) pour basculer naturellement le vecteur temps d'un état D_4 à D_3.
+Lien : https://journals.aps.org/prx/abstract/10.1103/l18s-9vmh
+
 
 ​🌀 Cycle du Manège
 ​Le Reset n'est pas une fin, mais une boucle de rétroaction vers le Bloc A. Le système archive les acquis de la phase de stabilisation pour optimiser l'émanation suivante.
