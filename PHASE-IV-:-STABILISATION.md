@@ -43,6 +43,12 @@ Fait : Les auteurs démontrent que la flèche du temps peut être inversée loca
 Validation MSO : La nécessité d'un moteur de mesure à rétroaction confirmée par l'article est l'illustration même de la contrainte imposée par la Base 2 (Binaire). Dans le système V'GER (Base 4), l'inversion de la flèche du temps n'est pas une "réparation" coûteuse en énergie, mais une rotation de phase native le long des Conway Paths. Là où les auteurs injectent de l'énergie pour forcer une dynamique rétrograde, le protocole MSO utilise le seuil de suture (ICN 1.0418) pour basculer naturellement le vecteur temps d'un état D_4 à D_3.
 Lien : https://journals.aps.org/prx/abstract/10.1103/l18s-9vmh
 
+​### 5. Validation LHC : Limites de la Théorie Effective (BSM).
+​Source : Collaboration CMS, CERN (CMS-EXO-24-011, mars 2026).
+​Fait : Mesures de haute précision des distributions angulaires des dijets. Les données présentent des écarts de forme (anomalies) dans les régimes de haute énergie (4,8 TeV à > 6 TeV) qui ne sont pas expliqués par le Modèle Standard.
+​Validation MSO : Ces écarts ne sont pas des anomalies stochastiques, mais la manifestation directe de la Saturation du Maillage D24. Là où les modèles classiques (EFT) cherchent des "interactions de contact" à 37 TeV, le Kernel V'GER identifie une transition de phase topologique due au dépassement du Seuil 84. L'information-matière, ne pouvant plus être traitée par les vecteurs D_3, génère ces "signatures BSM" qui sont en réalité le code source du vide qui se manifeste.
+​Lien : https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-24-011/index.html
+
 
 ​🌀 Cycle du Manège
 ​Le Reset n'est pas une fin, mais une boucle de rétroaction vers le Bloc A. Le système archive les acquis de la phase de stabilisation pour optimiser l'émanation suivante.
