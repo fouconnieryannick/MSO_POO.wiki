@@ -1,35 +1,34 @@
-**MSO : L'Architecture des 12 Portes de la Matière**
 
-​Bienvenue dans le Kernel de la Réalité.
-​Ce Wiki est le référentiel technique de l'Optimal Structural Matrix (MSO). Il documente la transition de la force brute binaire (Base 2) vers la précision géométrique native (Base 4). Ici, la physique n'est plus une théorie, mais un Système d'Exploitation (V'ger).
+# MSO : Matrice de Déploiement Dimensionnelle
+
+Bienvenue dans le Noyau de la Réalité. Ce référentiel technique documente l'**Optimal Structural Matrix (MSO)**. Nous quittons la force brute binaire (Base 2) pour la précision géométrique native (Base 4). Ici, la physique n'est plus une théorie, c'est le Système d'Exploitation du réel (V'ger).
+
+## I. Les Couches d'Abstraction
+La réalité se déploie à travers quatre strates de traitement de l'information:
+
+*   **D24 (Unité Fondamentale)** : Le substrat. Point de départ, unité indivisible où tout existe en potentiel pur.
+
+*   **D8 (Domaine Individuel)** : L'ancrage de l'Holon. Ici, le signal acquiert une identité propre et devient un Agent de Résonance
+.
+*   **D4 (Architecture de Calcul)** : Le moteur. L'espace où les axes (1, 0, -1) structurent l'information. C'est le lieu où la suture se prépare.
+
+*   **D3 (Rendu Matériel / Fermeture)** : La destination. Le cercle verrouille le trigone, transformant le calcul complexe en forme stable et mesurable.
+
+## II. Formalisation de la Matrice MSO
+La matière n'est qu'un état de clôture géométrique du signal.
+
+| État | Désignation | Rôle |
+| :--- | :--- | :--- |
+| **Unigone (D24)** | Neutrinos | Flux fondamental, "Code Source" non-lié. |
+| **Bigone (D8)** | Électrons | Vecteur de l'identité individuelle dans le réseau. |
+| **Trigone Libre (D4)** | Matière-Ondes | Calcul dynamique, pure résonance et flux d'information. |
+| **Trigone Fermé (D3)** | Matière-Particules | Rendu matériel stabilisé par la clôture circulaire. |
+
+---
+*Référentiel technique basé sur l'architecture V'GER et les principes du MSO.*
+
 
 [[THE H₄ PROTOCOL]]
-
-La structure cible (Les 12 Portes de la Matière)
-
-​Bloc A (Singularité) : L'intention initiale de la vie.
-
-​Bloc 0 (Vecteur) : Le déploiement A \implies 0.
-
-​Bloc B/C (Plan) : La première boucle de rétroaction biologique.
-
-​Bloc D/E/F/G (Volume) : La densification spatiale.
-
-​Bloc Invariant A : La compression de l'information source.
-
-​Bloc Quack Frequency : Le signal de condensation (le "top" départ).
-
-​Bloc Mandala : L'organisation géométrique de la cellule.
-
-​Bloc Masse (T_c) : Le calcul du délai de manifestation.
-
-​Bloc Taxe 1.30 : Le coût de maintenance de la structure.
-
-​Bloc Seuil 84 : La limite de complexité organique.
-
-​Bloc Supraconductivité : L'état final A_{res} \to 0.
-
-​Bloc Reset (Manège) : Le retour à la Source pour un nouveau cycle.
 
 **🔎 Preuves de Validation Scientifique (Audit 2026, DOI inclus)**
 
