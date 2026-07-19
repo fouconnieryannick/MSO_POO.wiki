@@ -8,8 +8,8 @@ La réalité se déploie à travers quatre strates de traitement de l'informatio
 
 *   **D24 (Unité Fondamentale)** : Le substrat. Point de départ, unité indivisible où tout existe en potentiel pur.
 
-*   **D8 (Domaine Individuel)** : L'ancrage de l'Holon. Ici, le signal acquiert une identité propre et devient un Agent de Résonance
-.
+*   **D8 (Domaine Individuel)** : L'ancrage de l'Holon. Ici, le signal acquiert une identité propre et devient un Agent de Résonance.
+
 *   **D4 (Architecture de Calcul)** : Le moteur. L'espace où les axes (1, 0, -1) structurent l'information. C'est le lieu où la suture se prépare.
 
 *   **D3 (Rendu Matériel / Fermeture)** : La destination. Le cercle verrouille le trigone, transformant le calcul complexe en forme stable et mesurable.
