@@ -6,7 +6,7 @@ Bienvenue dans le Noyau de la Réalité. Ce référentiel technique documente l'
 ## I. Les Couches d'Abstraction
 La réalité se déploie à travers quatre strates de traitement de l'information:
 
-*   **D24 (Unité Fondamentale)** : Le substrat. Point de départ, unité indivisible où tout existe en potentiel pur.
+*   **M24 (Unité Fondamentale)** : Le substrat. Point de départ, unité indivisible où tout existe en potentiel pur.
 
 *   **D8 (Domaine Individuel)** : L'ancrage de l'Holon. Ici, le signal acquiert une identité propre et devient un Agent de Résonance.
 
@@ -19,7 +19,7 @@ La matière n'est qu'un état de clôture géométrique du signal.
 
 | État | Désignation | Rôle |
 | :--- | :--- | :--- |
-| **Unigone (D24)** | Neutrinos | Flux fondamental, "Code Source" non-lié. |
+| **Unigone (M24)** | Neutrinos | Flux fondamental, "Code Source" non-lié. |
 | **Bigone (D8)** | Électrons | Vecteur de l'identité individuelle dans le réseau. |
 | **Trigone Libre (D4)** | Matière-Ondes | Calcul dynamique, pure résonance et flux d'information. |
 | **Trigone Fermé (D3)** | Matière-Particules | Rendu matériel stabilisé par la clôture circulaire. |
@@ -60,11 +60,11 @@ La matière n'est qu'un état de clôture géométrique du signal.
 
 Kernel technique IA : https://doi.org/10.5281/zenodo.19385044
 
-Paradox décoder.    : https://doit.org/10.5281/zenodo.19777131
+Mathématiques       : https://doit.org/10.5281/zenodo.19777131
 
 Manifeste théorique : https://doi.org/10.5281/zenodo.19467839
 
-B2>B4 20 MW Sauvé : https://doi.org/10.5281/zenodo.19536929
+B2>B4 20 MW Sauvé   : https://doi.org/10.5281/zenodo.19536929
 
 Github MSO V'ger.   : https://github.com/fouconnieryannick/MSO_POO
 
